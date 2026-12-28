@@ -1,0 +1,20 @@
+@API_HostAddress = http://localhost:5185
+
+GET {{API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
+GET {{API_HostAddress}}/api/product
+Accept: application/json
+
+###
+GET {{API_HostAddress}}/api/product/100
+Accept: application/json
+
+###
+GET {{API_HostAddress}}/api/product/brands
+Accept: application/json
+
+###
+GET {{API_HostAddress}}/api/product/types
+Accept: application/json
